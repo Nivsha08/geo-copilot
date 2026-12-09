@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm *)",
+      "Bash(npx wrangler dev *)",
+      "Bash(duckdb *)",
+      "Bash(git status)", "Bash(git diff *)", "Bash(git log *)",
+      "Bash(git add *)", "Bash(git commit *)", "Bash(git switch *)",
+      "Bash(git push origin *)",
+      "Bash(gh pr create *)", "Bash(gh pr view *)", "Bash(gh pr checks *)",
+      "Bash(gh run list *)", "Bash(gh run view *)",
+      "WebFetch(domain:firms.modaps.eosdis.nasa.gov)", "WebFetch(domain:earthquake.usgs.gov)"
+    ],
+    "deny": [
+      "Read(./.env*)", "Read(./apps/worker/.dev.vars)",
+      "Bash(npx wrangler deploy *)", "Bash(npx wrangler secret *)",
+      "Bash(pnpm deploy *)", "Bash(pnpm run deploy *)",
+      "Bash(gh secret *)", "Bash(gh repo delete *)",
+      "Bash(git push --force *)", "Bash(git push -f *)"
+    ]
+  }
+}

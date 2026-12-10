@@ -1,2 +1,2 @@
-# geo-copilot
-AI copilot for geo workflows.
+# Real Estate Copilot
+

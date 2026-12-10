@@ -9,7 +9,10 @@
       "Bash(git push origin *)",
       "Bash(gh pr create *)", "Bash(gh pr view *)", "Bash(gh pr checks *)",
       "Bash(gh run list *)", "Bash(gh run view *)",
-      "WebFetch(domain:firms.modaps.eosdis.nasa.gov)", "WebFetch(domain:earthquake.usgs.gov)"
+      "WebFetch(domain:www.odata.org.il)", 
+      "WebFetch(domain:gtfs.mot.gov.il)", 
+      "WebFetch(domain:docs.overturemaps.org)", 
+      "WebFetch(domain:duckdb.org)"
     ],
     "deny": [
       "Read(./.env*)", "Read(./apps/worker/.dev.vars)",
